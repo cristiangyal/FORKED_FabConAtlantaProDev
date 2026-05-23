@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 295" width="900" height="295">
+  <!--
+    Logo: plastic pro | productie publicitara
+    Culori: #231f20 (negru grafic), #CC1718 (rosu)
+    Font principal: Arial Black / Franklin Gothic Heavy (bold 900)
+    Font subtitlu: Arial / Helvetica
+    IMPORTANT pentru tipar: convertiti textul la contururi (outlines)
+    inainte de export final (Illustrator: Type > Create Outlines)
+  -->
+
+  <!-- Textul principal "plastic pro" -->
+  <text
+    font-family="'Arial Black', 'Franklin Gothic Heavy', 'Helvetica Neue', Arial, sans-serif"
+    font-weight="900"
+    font-size="142"
+    y="205">
+    <tspan x="20" fill="#231f20">p</tspan><tspan fill="#CC1718">lastic</tspan><tspan fill="#231f20"> pro</tspan>
+  </text>
+
+  <!-- Subtitlul "productie publicitara" -->
+  <text
+    x="20"
+    y="262"
+    font-family="'Arial', 'Helvetica Neue', Helvetica, sans-serif"
+    font-weight="400"
+    font-size="46"
+    letter-spacing="0.5"
+    fill="#231f20">productie publicitara</text>
+</svg>
